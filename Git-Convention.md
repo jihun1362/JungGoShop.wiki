@@ -103,3 +103,6 @@
 - 코드 리뷰 연습
 - 리뷰어 지정은 PR 보낸 사람이 알아서 지정
 - PR 머지는 보낸 사람이 리뷰 확인 후 문제 없으면 머지
+
+
+### [home으로 돌아가기](https://github.com/jihun1362/JungGoShop/wiki)
