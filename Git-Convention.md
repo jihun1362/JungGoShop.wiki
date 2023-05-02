@@ -91,7 +91,7 @@
     - refactor 브랜치에서 refactoring 후 develop 브랜치로 PR
 
 - 프로젝트 끝난 후 develop → main 머지
-    - feature 브랜치에서 기능을 완성을 한 후 develop 브랜치로 PR
+- feature 브랜치에서 기능을 완성을 한 후 develop 브랜치로 PR
     
 
 
